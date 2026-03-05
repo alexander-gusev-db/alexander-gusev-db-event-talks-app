@@ -1,0 +1,50 @@
+[
+    {
+        "id": "talk1",
+        "title": "The Future of AI in Web Development",
+        "speakers": ["Alice Wonderland"],
+        "category": ["AI", "Web Development", "Frontend"],
+        "duration": 60,
+        "description": "Explore how artificial intelligence is shaping the future of web development, from automated code generation to intelligent user interfaces."
+    },
+    {
+        "id": "talk2",
+        "title": "Deep Dive into Microservices with Node.js",
+        "speakers": ["Bob Thebuilder", "Charlie Chaplin"],
+        "category": ["Backend", "Node.js", "Microservices"],
+        "duration": 60,
+        "description": "An in-depth look at designing and implementing scalable microservices architectures using Node.js and related technologies."
+    },
+    {
+        "id": "talk3",
+        "title": "Containerization Best Practices with Docker and Kubernetes",
+        "speakers": ["David Docker"],
+        "category": ["DevOps", "Containers", "Kubernetes"],
+        "duration": 60,
+        "description": "Learn the essential best practices for containerizing your applications with Docker and orchestrating them effectively with Kubernetes."
+    },
+    {
+        "id": "talk4",
+        "title": "Mastering Modern CSS Layouts (Flexbox & Grid)",
+        "speakers": ["Eve Styles"],
+        "category": ["Frontend", "CSS"],
+        "duration": 60,
+        "description": "Unlock the power of modern CSS layouts. A comprehensive guide to Flexbox and Grid for responsive and robust web designs."
+    },
+    {
+        "id": "talk5",
+        "title": "Securing Your Web Applications: A Comprehensive Guide",
+        "speakers": ["Frank Firewall", "Grace Hopper"],
+        "category": ["Security", "Web Development"],
+        "duration": 60,
+        "description": "Understand common web vulnerabilities and implement best practices to secure your applications against various threats."
+    },
+    {
+        "id": "talk6",
+        "title": "Data Visualization with D3.js and Beyond",
+        "speakers": ["Hannah Charts"],
+        "category": ["Frontend", "Data Visualization", "JavaScript"],
+        "duration": 60,
+        "description": "Discover the art of telling stories with data. This talk covers D3.js fundamentals and explores other cutting-edge visualization libraries."
+    }
+]

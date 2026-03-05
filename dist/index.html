@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Talk Event Schedule</title>
+    <style>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1 {
+    color: #0056b3;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#categorySearch {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.schedule {
+    display: grid;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.talk-card, .break-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.talk-card h2, .break-card h2 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+.talk-card .time, .break-card .time {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.talk-card .speakers {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.talk-card .category {
+    font-size: 0.9em;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.talk-card .category span {
+    background-color: #e7f3ff;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.talk-card .description {
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.break-card {
+    background-color: #e9ecef;
+    border-left: 5px solid #6c757d;
+}
+
+.break-card h2 {
+    color: #6c757d;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+    <style id="injected-styles"></style>
+</head>
+<body>
+    <h1>Tech Talk Event Schedule</h1>
+
+    <div class="search-container">
+        <input type="text" id="categorySearch" placeholder="Search by category...">
+    </div>
+
+    <div class="schedule" id="schedule-container">
+        
+            <div class="talk-card" data-category="ai web development frontend">
+                <div class="time">10:00 AM - 11:00 AM</div>
+                <h2>The Future of AI in Web Development</h2>
+                <div class="speakers">Speakers: Alice Wonderland</div>
+                <div class="category">Categories: <span>AI</span><span>Web Development</span><span>Frontend</span></div>
+                <div class="description">Explore how artificial intelligence is shaping the future of web development, from automated code generation to intelligent user interfaces.</div>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">11:00 AM - 11:10 AM</div>
+                <h2>Transition Break</h2>
+            </div>
+            
+            <div class="talk-card" data-category="backend node.js microservices">
+                <div class="time">11:10 AM - 12:10 PM</div>
+                <h2>Deep Dive into Microservices with Node.js</h2>
+                <div class="speakers">Speakers: Bob Thebuilder, Charlie Chaplin</div>
+                <div class="category">Categories: <span>Backend</span><span>Node.js</span><span>Microservices</span></div>
+                <div class="description">An in-depth look at designing and implementing scalable microservices architectures using Node.js and related technologies.</div>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">12:10 PM - 12:20 PM</div>
+                <h2>Transition Break</h2>
+            </div>
+            
+            <div class="talk-card" data-category="devops containers kubernetes">
+                <div class="time">12:20 PM - 01:20 PM</div>
+                <h2>Containerization Best Practices with Docker and Kubernetes</h2>
+                <div class="speakers">Speakers: David Docker</div>
+                <div class="category">Categories: <span>DevOps</span><span>Containers</span><span>Kubernetes</span></div>
+                <div class="description">Learn the essential best practices for containerizing your applications with Docker and orchestrating them effectively with Kubernetes.</div>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">01:20 PM - 01:30 PM</div>
+                <h2>Transition Break</h2>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">01:30 PM - 02:30 PM</div>
+                <h2>Lunch Break</h2>
+            </div>
+            
+            <div class="talk-card" data-category="frontend css">
+                <div class="time">02:30 PM - 03:30 PM</div>
+                <h2>Mastering Modern CSS Layouts (Flexbox & Grid)</h2>
+                <div class="speakers">Speakers: Eve Styles</div>
+                <div class="category">Categories: <span>Frontend</span><span>CSS</span></div>
+                <div class="description">Unlock the power of modern CSS layouts. A comprehensive guide to Flexbox and Grid for responsive and robust web designs.</div>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">03:30 PM - 03:40 PM</div>
+                <h2>Transition Break</h2>
+            </div>
+            
+            <div class="talk-card" data-category="security web development">
+                <div class="time">03:40 PM - 04:40 PM</div>
+                <h2>Securing Your Web Applications: A Comprehensive Guide</h2>
+                <div class="speakers">Speakers: Frank Firewall, Grace Hopper</div>
+                <div class="category">Categories: <span>Security</span><span>Web Development</span></div>
+                <div class="description">Understand common web vulnerabilities and implement best practices to secure your applications against various threats.</div>
+            </div>
+            
+            <div class="break-card">
+                <div class="time">04:40 PM - 04:50 PM</div>
+                <h2>Transition Break</h2>
+            </div>
+            
+            <div class="talk-card" data-category="frontend data visualization javascript">
+                <div class="time">04:50 PM - 05:50 PM</div>
+                <h2>Data Visualization with D3.js and Beyond</h2>
+                <div class="speakers">Speakers: Hannah Charts</div>
+                <div class="category">Categories: <span>Frontend</span><span>Data Visualization</span><span>JavaScript</span></div>
+                <div class="description">Discover the art of telling stories with data. This talk covers D3.js fundamentals and explores other cutting-edge visualization libraries.</div>
+            </div>
+            
+    </div>
+
+    <script>document.addEventListener('DOMContentLoaded', () => {
+    const searchInput = document.getElementById('categorySearch');
+    const scheduleContainer = document.getElementById('schedule-container');
+
+    searchInput.addEventListener('input', (event) => {
+        const searchTerm = event.target.value.toLowerCase().trim();
+        const talkCards = scheduleContainer.querySelectorAll('.talk-card');
+
+        talkCards.forEach(card => {
+            const categoriesElement = card.querySelector('.category');
+            if (categoriesElement) {
+                const categories = categoriesElement.textContent.toLowerCase();
+                if (categories.includes(searchTerm) || searchTerm === '') {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            }
+        });
+    });
+});
+</script>
+    <script id="injected-script"></script>
+</body>
+</html>
